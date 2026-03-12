@@ -5,10 +5,16 @@ import { GeistSans } from "geist/font/sans"
 import "./globals.css"
 import { cn } from "@/lib/utils";
 
-export const metadata: Metadata = {
-  title: "로지스택 - 세무/인사 계산기",
-  description: "정확하고 빠른 4대보험, 근로소득세 계산기",
-}
+export const metadata = {
+  title: "로지스택 | 세무-인사 계산기",
+  description: "정확하고 빠른 세무/인사 계산기입니다.",
+  openGraph: {
+  title: "로지스택 | 세무-인사 계산기",
+  description: "정확하고 빠른 세무/인사 계산기입니다.",
+  type: "website",
+  images: ["/icon.svg"],
+  },
+  };
 
 export default function RootLayout({
   children,

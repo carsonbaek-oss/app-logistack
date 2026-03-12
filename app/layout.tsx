@@ -12,7 +12,7 @@ export const metadata = {
   title: "로지스택 | 세무-인사 계산기",
   description: "정확하고 빠른 세무/인사 계산기입니다.",
   type: "website",
-  images: ["/icon.svg"],
+  images: ["/thumbnail.png"],
   },
   };
 
